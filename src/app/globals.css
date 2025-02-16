@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: 'Lexend', sans-serif;
+}
+
+@keyframes gradientAnimation {
+  0% {
+    background: linear-gradient(45deg, #2c3e50, #34495e); /* Biru gelap dan abu-abu */
+  }
+  50% {
+    background: linear-gradient(45deg, #8e44ad, #2c3e50); /* Ungu gelap dan biru */
+  }
+  100% {
+    background: linear-gradient(45deg, #1c2833, #7f8c8d); /* Hitam dan abu-abu tua */
+  }
+}
+
+.bg-gradient-dynamic {
+  animation: gradientAnimation 10s ease infinite;
+}
+
+.bg-primary{
+  background-color: rgba(7, 15, 43, 1);
+}
