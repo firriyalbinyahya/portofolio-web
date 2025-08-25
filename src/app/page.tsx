@@ -5,7 +5,6 @@ export default function Home() {
 
   return (
     <div className=" text-white min-h-screen flex flex-col justify-center items-center px-6">
-      {/* Hero Section */}
       <motion.h1
         className="text-4xl md:text-6xl font-bold"
         initial={{ opacity: 0, y: -20 }}
